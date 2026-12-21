@@ -9,6 +9,7 @@ I'm a programming student from Portugal with the goal of becoming a Software Eng
 - CodeIgniter (PHP FrameWork)
 - JavaScript
 - Node.js
+- WebService and API's (JS)
 - Android application development (Java)
 - Design Patterns (Singleton, Adapter, ...)
 - UML Diagrams
