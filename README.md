@@ -6,6 +6,7 @@ I'm a programming student from Portugal with the goal of becoming a Software Eng
 - SQL
 - Java (Object-Oriented Programming)
 - PHP (MVC)
+- CodeIgniter (PHP FrameWork)
 - JavaScript
 - Node.js
 - Android application development (Java)
@@ -15,12 +16,6 @@ I'm a programming student from Portugal with the goal of becoming a Software Eng
   - Activity Diagrams
   - Component Diagrams
   - ...
-  - 
-
-## Currently Learning
-- Laravel (PHP Framework)
-- C++
-- Git & GitHub
 
 
 ## Career Goal
